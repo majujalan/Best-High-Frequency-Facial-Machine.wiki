@@ -23,7 +23,7 @@ The proof is the number of emerging new salons with little capital but could gro
 3. Have uniqueness
 When you mem open the business salon Salon You should have unique from other salons. Because the number of salons that have been scattered everywhere, if we do not have unique and special appeal then the consumer will be difficult to come up. Almost every inch of the road there is a beauty salon there. UNIQUE that's the key word. What is unique about it? Please create a version of your own uniqueness. Any element of uniqueness: 
 a. A new discovery. If you have new discoveries about beauty care model or find new beauty products, then this could be a uniqueness factor. Suppose you find that to make facial skin becomes smoother is to use egg yolk mask. Immediately, these findings patented, so that only you have this unique, anyone using it must pay royalties on you. 
-b. The sophistication and completeness of the facial tool. These advantages are usually of interest only to people with money. Because it is to get the sophistication and completeness of facilities require substantial capital, so instead you are wearing a heavy price on his services. 
+b. The sophistication and completeness of the [facial tools](https://github.com/majujalan/Best-High-Frequency-Facial-Machine/). These advantages are usually of interest only to people with money. Because it is to get the sophistication and completeness of facilities require substantial capital, so instead you are wearing a heavy price on his services. 
 
 4. Prioritize service
 businesses open salon business is engaged in. Because his name services, then he is in direct contact between buyers and sellers. Another case with products that do not require contact between buyers and sellers. 
